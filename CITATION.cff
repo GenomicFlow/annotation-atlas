@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite Annotation Atlas and record the precise revision if used in a publication or thesis."
+title: "Annotation Atlas"
+authors:
+  - name: "GenomicFlow"
+type: software
+version: "0.1.0-prototype"
+date-released: 2026-12-29
+url: "https://github.com/GenomicFlow/annotation-atlas"
+repository-code: "https://github.com/GenomicFlow/annotation-atlas"

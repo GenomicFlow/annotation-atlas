@@ -1,0 +1,10 @@
+LOCUS       FICTIONAL_RING             1000 bp    DNA     circular
+FEATURES             Location/Qualifiers
+     source          1..1000
+     Band_A          join(950..1000,1..65)
+     Band_B          125..240
+     Band_D          complement(310..470)
+     Band_A          540..670
+     Band_E          665..770
+     Band_E          865..935
+//
